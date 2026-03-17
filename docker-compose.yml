@@ -1,0 +1,27 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto
+    container_name: aegis_broker
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+      - ./mosquitto/log:/mosquitto/log
+
+  backend:
+    build: ./backend
+    container_name: aegis_ai_core
+    depends_on:
+      - mosquitto
+    volumes:
+      - ./backend:/app
+      - ./data:/app/data  # <--- VITAL: Para que la DB se guarde en tu PC
+    ports:
+      - "8000:8000"
+    environment:
+      - MQTT_HOST=mosquitto
+    # Esto permite que el contenedor use 'host.docker.internal' para ver a Ollama
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

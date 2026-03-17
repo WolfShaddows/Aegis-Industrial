@@ -1,0 +1,6 @@
+ultralytics
+paho-mqtt
+fastapi
+uvicorn
+opencv-python-headless
+requests

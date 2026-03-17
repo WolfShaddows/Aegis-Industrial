@@ -1,0 +1,317 @@
+1773726343: mosquitto version 2.1.2 starting
+1773726343: Config loaded from /mosquitto/config/mosquitto.conf.
+1773726343: Bridge support available.
+1773726343: Persistence support available.
+1773726343: TLS support available.
+1773726343: TLS-PSK support available.
+1773726343: Websockets support available.
+1773726343: Opening ipv4 listen socket on port 1883.
+1773726343: Opening ipv6 listen socket on port 1883.
+1773726343: mosquitto version 2.1.2 running
+1773726626: mosquitto version 2.1.2 terminating
+1773726626: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773726707: mosquitto version 2.1.2 starting
+1773726707: Config loaded from /mosquitto/config/mosquitto.conf.
+1773726707: Bridge support available.
+1773726707: Persistence support available.
+1773726707: TLS support available.
+1773726707: TLS-PSK support available.
+1773726707: Websockets support available.
+1773726707: Opening ipv4 listen socket on port 1883.
+1773726707: Opening ipv6 listen socket on port 1883.
+1773726707: mosquitto version 2.1.2 running
+1773726710: New connection from 172.18.0.3:55891 on port 1883.
+1773726710: New client connected from 172.18.0.3:55891 as Aegis_AI_Core (p4, c1, k60).
+1773726711: Client Aegis_AI_Core [172.18.0.3:55891] disconnected: connection closed by client.
+1773726887: mosquitto version 2.1.2 terminating
+1773726887: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773726897: mosquitto version 2.1.2 starting
+1773726897: Config loaded from /mosquitto/config/mosquitto.conf.
+1773726897: Bridge support available.
+1773726897: Persistence support available.
+1773726897: TLS support available.
+1773726897: TLS-PSK support available.
+1773726897: Websockets support available.
+1773726897: Opening ipv4 listen socket on port 1883.
+1773726897: Opening ipv6 listen socket on port 1883.
+1773726897: mosquitto version 2.1.2 running
+1773726899: New connection from 172.18.0.3:43059 on port 1883.
+1773726899: New client connected from 172.18.0.3:43059 as Aegis_AI_Core (p4, c1, k60).
+1773726935: Client Aegis_AI_Core [172.18.0.3:43059] disconnected: connection closed by client.
+1773727152: mosquitto version 2.1.2 terminating
+1773727152: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773727185: mosquitto version 2.1.2 starting
+1773727185: Config loaded from /mosquitto/config/mosquitto.conf.
+1773727185: Bridge support available.
+1773727185: Persistence support available.
+1773727185: TLS support available.
+1773727185: TLS-PSK support available.
+1773727185: Websockets support available.
+1773727185: Opening ipv4 listen socket on port 1883.
+1773727185: Opening ipv6 listen socket on port 1883.
+1773727185: mosquitto version 2.1.2 running
+1773727188: New connection from 172.18.0.3:48137 on port 1883.
+1773727188: New client connected from 172.18.0.3:48137 as Aegis_AI_Core (p4, c1, k60).
+1773727222: Client Aegis_AI_Core [172.18.0.3:48137] disconnected: connection closed by client.
+1773727374: mosquitto version 2.1.2 terminating
+1773727374: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773727412: mosquitto version 2.1.2 starting
+1773727412: Config loaded from /mosquitto/config/mosquitto.conf.
+1773727412: Bridge support available.
+1773727412: Persistence support available.
+1773727412: TLS support available.
+1773727412: TLS-PSK support available.
+1773727412: Websockets support available.
+1773727412: Opening ipv4 listen socket on port 1883.
+1773727412: Opening ipv6 listen socket on port 1883.
+1773727412: mosquitto version 2.1.2 running
+1773727415: New connection from 172.18.0.3:35541 on port 1883.
+1773727415: New client connected from 172.18.0.3:35541 as Aegis_AI_Core (p4, c1, k60).
+1773727418: New connection from 172.18.0.1:59670 on port 1883.
+1773727418: New client connected from 172.18.0.1:59670 as Monitor_Dashboard (p4, c1, k60).
+1773727449: Client Aegis_AI_Core [172.18.0.3:35541] disconnected: connection closed by client.
+1773729040: mosquitto version 2.1.2 terminating
+1773729040: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773730081: mosquitto version 2.1.2 starting
+1773730081: Config loaded from /mosquitto/config/mosquitto.conf.
+1773730081: Bridge support available.
+1773730081: Persistence support available.
+1773730081: TLS support available.
+1773730081: TLS-PSK support available.
+1773730081: Websockets support available.
+1773730081: Opening ipv4 listen socket on port 1883.
+1773730081: Opening ipv6 listen socket on port 1883.
+1773730081: mosquitto version 2.1.2 running
+1773730086: New connection from 172.18.0.3:33427 on port 1883.
+1773730086: New client connected from 172.18.0.3:33427 as Aegis_AI_Core (p4, c1, k60).
+1773730099: New connection from 172.18.0.1:49336 on port 1883.
+1773730099: New client connected from 172.18.0.1:49336 as Monitor_Dashboard (p4, c1, k60).
+1773730125: Client Aegis_AI_Core [172.18.0.3:33427] disconnected: connection closed by client.
+1773730628: mosquitto version 2.1.2 terminating
+1773730628: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773731011: mosquitto version 2.1.2 starting
+1773731011: Config loaded from /mosquitto/config/mosquitto.conf.
+1773731011: Bridge support available.
+1773731011: Persistence support available.
+1773731011: TLS support available.
+1773731011: TLS-PSK support available.
+1773731011: Websockets support available.
+1773731011: Opening ipv4 listen socket on port 1883.
+1773731011: Opening ipv6 listen socket on port 1883.
+1773731011: mosquitto version 2.1.2 running
+1773731014: New connection from 172.18.0.3:45283 on port 1883.
+1773731014: New client connected from 172.18.0.3:45283 as Aegis_AI_Core (p4, c1, k60).
+1773731017: New connection from 172.18.0.1:47802 on port 1883.
+1773731017: New client connected from 172.18.0.1:47802 as Monitor_Dashboard (p4, c1, k60).
+1773731413: Client Aegis_AI_Core [172.18.0.3:45283] disconnected: connection closed by client.
+1773731413: mosquitto version 2.1.2 terminating
+1773731413: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773732189: mosquitto version 2.1.2 starting
+1773732189: Config loaded from /mosquitto/config/mosquitto.conf.
+1773732189: Bridge support available.
+1773732189: Persistence support available.
+1773732189: TLS support available.
+1773732189: TLS-PSK support available.
+1773732189: Websockets support available.
+1773732189: Opening ipv4 listen socket on port 1883.
+1773732189: Opening ipv6 listen socket on port 1883.
+1773732189: mosquitto version 2.1.2 running
+1773732190: New connection from 172.18.0.2:59761 on port 1883.
+1773732190: New client connected from 172.18.0.2:59761 as Aegis_AI_Core (p4, c1, k60).
+1773732194: New connection from 172.18.0.1:39008 on port 1883.
+1773732194: New client connected from 172.18.0.1:39008 as Monitor_Dashboard (p4, c1, k60).
+1773732196: Client Monitor_Dashboard [172.18.0.1:39008] disconnected: connection closed by client.
+1773732398: New connection from 172.18.0.1:58244 on port 1883.
+1773732398: New client connected from 172.18.0.1:58244 as Monitor_Dashboard (p4, c1, k60).
+1773732400: Client Monitor_Dashboard [172.18.0.1:58244] disconnected: connection closed by client.
+1773732452: Client Aegis_AI_Core [172.18.0.2:59761] disconnected: connection closed by client.
+1773732452: mosquitto version 2.1.2 terminating
+1773732452: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773732460: mosquitto version 2.1.2 starting
+1773732460: Config loaded from /mosquitto/config/mosquitto.conf.
+1773732460: Bridge support available.
+1773732460: Persistence support available.
+1773732460: TLS support available.
+1773732460: TLS-PSK support available.
+1773732460: Websockets support available.
+1773732460: Opening ipv4 listen socket on port 1883.
+1773732460: Opening ipv6 listen socket on port 1883.
+1773732460: mosquitto version 2.1.2 running
+1773732467: New connection from 172.18.0.1:37752 on port 1883.
+1773732467: New client connected from 172.18.0.1:37752 as Monitor_Dashboard (p4, c1, k60).
+1773732810: mosquitto version 2.1.2 terminating
+1773732810: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773732843: mosquitto version 2.1.2 starting
+1773732843: Config loaded from /mosquitto/config/mosquitto.conf.
+1773732843: Bridge support available.
+1773732843: Persistence support available.
+1773732843: TLS support available.
+1773732843: TLS-PSK support available.
+1773732843: Websockets support available.
+1773732843: Opening ipv4 listen socket on port 1883.
+1773732843: Opening ipv6 listen socket on port 1883.
+1773732843: mosquitto version 2.1.2 running
+1773732854: mosquitto version 2.1.2 terminating
+1773732854: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773732865: mosquitto version 2.1.2 starting
+1773732865: Config loaded from /mosquitto/config/mosquitto.conf.
+1773732865: Bridge support available.
+1773732865: Persistence support available.
+1773732865: TLS support available.
+1773732865: TLS-PSK support available.
+1773732865: Websockets support available.
+1773732865: Opening ipv4 listen socket on port 1883.
+1773732865: Opening ipv6 listen socket on port 1883.
+1773732865: mosquitto version 2.1.2 running
+1773732873: New connection from 172.18.0.1:44774 on port 1883.
+1773732873: New client connected from 172.18.0.1:44774 as Monitor_Dashboard (p4, c1, k60).
+1773732964: mosquitto version 2.1.2 terminating
+1773732964: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773733397: mosquitto version 2.1.2 starting
+1773733397: Config loaded from /mosquitto/config/mosquitto.conf.
+1773733397: Bridge support available.
+1773733397: Persistence support available.
+1773733397: TLS support available.
+1773733397: TLS-PSK support available.
+1773733397: Websockets support available.
+1773733397: Opening ipv4 listen socket on port 1883.
+1773733397: Opening ipv6 listen socket on port 1883.
+1773733397: mosquitto version 2.1.2 running
+1773733401: New connection from 172.18.0.3:60945 on port 1883.
+1773733401: New client connected from 172.18.0.3:60945 as Aegis_AI_Core (p4, c1, k60).
+1773733408: New connection from 172.18.0.1:33572 on port 1883.
+1773733408: New client connected from 172.18.0.1:33572 as Monitor_Dashboard (p4, c1, k60).
+1773734641: mosquitto version 2.1.2 starting
+1773734641: Config loaded from /mosquitto/config/mosquitto.conf.
+1773734641: Bridge support available.
+1773734641: Persistence support available.
+1773734641: TLS support available.
+1773734641: TLS-PSK support available.
+1773734641: Websockets support available.
+1773734641: Opening ipv4 listen socket on port 1883.
+1773734641: Opening ipv6 listen socket on port 1883.
+1773734641: Opening ipv4 listen socket on port 9001.
+1773734641: Opening ipv6 listen socket on port 9001.
+1773734641: mosquitto version 2.1.2 running
+1773734644: New connection from 172.18.0.1:38678 on port 9001.
+1773734644: New client connected from 172.18.0.1:38678 as mqttjs_02ad8f9c (p4, c1, k60).
+1773734646: New connection from 172.18.0.3:40283 on port 1883.
+1773734646: New client connected from 172.18.0.3:40283 as Aegis_AI_Core (p4, c1, k60).
+1773734650: New connection from 172.18.0.1:36160 on port 1883.
+1773734650: New client connected from 172.18.0.1:36160 as Monitor_Dashboard (p4, c1, k60).
+1773734661: Client mqttjs_02ad8f9c [172.18.0.1:38678] disconnected: connection closed by client.
+1773734664: New connection from 172.18.0.1:59194 on port 9001.
+1773734664: New client connected from 172.18.0.1:59194 as mqttjs_d8296412 (p4, c1, k60).
+1773734664: New connection from 172.18.0.1:59210 on port 9001.
+1773734664: New client connected from 172.18.0.1:59210 as mqttjs_ddf5d1c9 (p4, c1, k60).
+1773734677: Client mqttjs_ddf5d1c9 [172.18.0.1:59210] disconnected: connection closed by client.
+1773734677: Client mqttjs_d8296412 [172.18.0.1:59194] disconnected: connection closed by client.
+1773734688: New connection from 172.18.0.1:60690 on port 9001.
+1773734688: New connection from 172.18.0.1:60692 on port 9001.
+1773734688: New client connected from 172.18.0.1:60692 as mqttjs_d5fb9b49 (p4, c1, k60).
+1773734688: New client connected from 172.18.0.1:60690 as mqttjs_87d92ab1 (p4, c1, k60).
+1773734698: Client mqttjs_87d92ab1 [172.18.0.1:60690] disconnected: connection closed by client.
+1773734698: Client mqttjs_d5fb9b49 [172.18.0.1:60692] disconnected: connection closed by client.
+1773734707: New connection from 172.18.0.1:42570 on port 9001.
+1773734707: New connection from 172.18.0.1:42586 on port 9001.
+1773734707: New client connected from 172.18.0.1:42570 as mqttjs_efadd2d8 (p4, c1, k60).
+1773734707: New client connected from 172.18.0.1:42586 as mqttjs_20dc833a (p4, c1, k60).
+1773734798: Client mqttjs_efadd2d8 [172.18.0.1:42570] disconnected: exceeded timeout.
+1773734899: New connection from 172.18.0.1:38090 on port 9001.
+1773734899: New connection from 172.18.0.1:38092 on port 9001.
+1773734899: New client connected from 172.18.0.1:38090 as mqttjs_5c8a42dc (p4, c1, k60).
+1773734899: New client connected from 172.18.0.1:38092 as mqttjs_fd8d6cac (p4, c1, k60).
+1773734905: Client mqttjs_fd8d6cac [172.18.0.1:38092] disconnected: connection closed by client.
+1773734905: Client mqttjs_5c8a42dc [172.18.0.1:38090] disconnected: connection closed by client.
+1773734914: New connection from 172.18.0.1:43674 on port 9001.
+1773734914: New connection from 172.18.0.1:43682 on port 9001.
+1773734914: New client connected from 172.18.0.1:43674 as mqttjs_539fb914 (p4, c1, k60).
+1773734914: New client connected from 172.18.0.1:43682 as mqttjs_b42ed072 (p4, c1, k60).
+1773734937: Client mqttjs_20dc833a [172.18.0.1:42586] disconnected: connection closed by client.
+1773734937: New connection from 172.18.0.1:60138 on port 9001.
+1773734937: New connection from 172.18.0.1:60152 on port 9001.
+1773734937: New client connected from 172.18.0.1:60152 as mqttjs_593fae7b (p4, c1, k60).
+1773734937: New client connected from 172.18.0.1:60138 as mqttjs_8b97d70d (p4, c1, k60).
+1773735005: Client mqttjs_539fb914 [172.18.0.1:43674] disconnected: exceeded timeout.
+1773735028: Client mqttjs_8b97d70d [172.18.0.1:60138] disconnected: exceeded timeout.
+1773736260: Client mqttjs_b42ed072 [172.18.0.1:43682] disconnected: connection closed by client.
+1773736263: Client mqttjs_593fae7b [172.18.0.1:60152] disconnected: connection closed by client.
+1773736277: Client Aegis_AI_Core [172.18.0.3:40283] disconnected: connection closed by client.
+1773736278: Client Monitor_Dashboard [172.18.0.1:36160] disconnected: connection closed by client.
+1773736278: mosquitto version 2.1.2 terminating
+1773736278: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773737628: mosquitto version 2.1.2 starting
+1773737628: Config loaded from /mosquitto/config/mosquitto.conf.
+1773737628: Bridge support available.
+1773737628: Persistence support available.
+1773737628: TLS support available.
+1773737628: TLS-PSK support available.
+1773737628: Websockets support available.
+1773737628: Opening ipv4 listen socket on port 1883.
+1773737628: Opening ipv6 listen socket on port 1883.
+1773737628: Opening ipv4 listen socket on port 9001.
+1773737628: Opening ipv6 listen socket on port 9001.
+1773737628: mosquitto version 2.1.2 running
+1773737643: New connection from 172.18.0.1:47726 on port 1883.
+1773737643: New client connected from 172.18.0.1:47726 as Monitor_Dashboard (p4, c1, k60).
+1773737681: Client Monitor_Dashboard [172.18.0.1:47726] disconnected: connection closed by client.
+1773737904: mosquitto version 2.1.2 terminating
+1773737904: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773737942: mosquitto version 2.1.2 starting
+1773737942: Config loaded from /mosquitto/config/mosquitto.conf.
+1773737942: Bridge support available.
+1773737942: Persistence support available.
+1773737942: TLS support available.
+1773737942: TLS-PSK support available.
+1773737942: Websockets support available.
+1773737942: Opening ipv4 listen socket on port 1883.
+1773737942: Opening ipv6 listen socket on port 1883.
+1773737942: Opening ipv4 listen socket on port 9001.
+1773737942: Opening ipv6 listen socket on port 9001.
+1773737942: mosquitto version 2.1.2 running
+1773737949: New connection from 172.18.0.3:40227 on port 1883.
+1773737949: New client connected from 172.18.0.3:40227 as Aegis_AI_Core (p4, c1, k60).
+1773737961: New connection from 172.18.0.1:32824 on port 1883.
+1773737961: New client connected from 172.18.0.1:32824 as Monitor_Dashboard (p4, c1, k60).
+1773737980: New connection from 172.18.0.1:49720 on port 9001.
+1773737980: New client connected from 172.18.0.1:49720 as mqttjs_598c72d7 (p4, c1, k60).
+1773737980: New connection from 172.18.0.1:49722 on port 9001.
+1773737980: New client connected from 172.18.0.1:49722 as mqttjs_3ca3690d (p4, c1, k60).
+1773738071: Client mqttjs_598c72d7 [172.18.0.1:49720] disconnected: exceeded timeout.
+1773739211: Client Aegis_AI_Core [172.18.0.3:40227] disconnected: connection closed by client.
+1773739212: mosquitto version 2.1.2 terminating
+1773739212: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773739887: mosquitto version 2.1.2 starting
+1773739887: Config loaded from /mosquitto/config/mosquitto.conf.
+1773739887: Bridge support available.
+1773739887: Persistence support available.
+1773739887: TLS support available.
+1773739887: TLS-PSK support available.
+1773739887: Websockets support available.
+1773739887: Opening ipv4 listen socket on port 1883.
+1773739887: Opening ipv6 listen socket on port 1883.
+1773739887: Opening ipv4 listen socket on port 9001.
+1773739887: Opening ipv6 listen socket on port 9001.
+1773739887: mosquitto version 2.1.2 running
+1773739892: New connection from 172.18.0.1:54364 on port 9001.
+1773739892: New client connected from 172.18.0.1:54364 as mqttjs_3ca3690d (p4, c1, k60).
+1773739892: New connection from 172.18.0.3:32885 on port 1883.
+1773739892: New client connected from 172.18.0.3:32885 as Aegis_AI_Core (p4, c1, k60).
+1773739898: New connection from 172.18.0.1:49732 on port 1883.
+1773739898: New client connected from 172.18.0.1:49732 as Monitor_Dashboard (p4, c1, k60).
+1773739916: New connection from 172.18.0.1:53914 on port 9001.
+1773739916: New connection from 172.18.0.1:53924 on port 9001.
+1773739917: New client connected from 172.18.0.1:53914 as mqttjs_2e9a82f5 (p4, c1, k60).
+1773739917: New client connected from 172.18.0.1:53924 as mqttjs_97785252 (p4, c1, k60).
+1773739920: New connection from 172.18.0.1:53932 on port 9001.
+1773739920: New connection from 172.18.0.1:53934 on port 9001.
+1773739920: New client connected from 172.18.0.1:53934 as mqttjs_04940dac (p4, c1, k60).
+1773739920: New client connected from 172.18.0.1:53932 as mqttjs_87822748 (p4, c1, k60).
+1773739926: Client mqttjs_97785252 [172.18.0.1:53924] disconnected: connection closed by client.
+1773739926: Client mqttjs_2e9a82f5 [172.18.0.1:53914] disconnected: connection closed by client.
+1773740011: Client mqttjs_87822748 [172.18.0.1:53932] disconnected: exceeded timeout.
+1773740029: Client mqttjs_3ca3690d [172.18.0.1:54364] disconnected: connection closed by client.
+1773741688: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1773742212: Client Aegis_AI_Core [172.18.0.3:32885] disconnected: connection closed by client.
+1773742212: mosquitto version 2.1.2 terminating
+1773742212: Saving in-memory database to /mosquitto/data//mosquitto.db.
